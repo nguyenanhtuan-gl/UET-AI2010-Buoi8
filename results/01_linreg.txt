@@ -1,0 +1,3 @@
+He so: [ 0.88 -0.27] Chan: 1.6
+RMSE: 0.71 | R2: 0.897
+Du doan diem: [6.6]

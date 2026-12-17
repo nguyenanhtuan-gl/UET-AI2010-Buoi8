@@ -1,0 +1,6 @@
+So vong lap: 8
+Tam cum (thu nhap, diem chi tieu):
+ [[29.  73.5]
+ [60.3 49. ]
+ [88.3 24.9]]
+Kich thuoc cum: [50 60 40]

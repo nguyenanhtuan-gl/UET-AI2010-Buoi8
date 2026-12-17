@@ -1,0 +1,13 @@
+== Chia 70/30, random_state=42 (giong 04_knn_scratch.py) ==
+k-NN (k=5)  train=0.971 test=0.978 (44/45 dung)
+[[15  0  0]
+ [ 0 15  0]
+ [ 0  1 14]]
+MLP (10,)   train=0.971 test=0.911 (41/45 dung)
+[[15  0  0]
+ [ 0 14  1]
+ [ 0  3 12]]
+
+== Lap lai 20 lan chia ngau nhien (test 30%) de danh gia do on dinh ==
+k-NN (k=5)  test trung binh=0.966 +- 0.025
+MLP (10,)   test trung binh=0.956 +- 0.030
